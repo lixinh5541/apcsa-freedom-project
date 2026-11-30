@@ -65,8 +65,30 @@
         SDL_RenderPresent(renderer);
     }
 ```
-
-
+### 11/30/26
+* Started to learn basic C++ code
+* I learned about structs
+* I learned about enum classes
+``` C++
+// Enum classes are like a user-defined data types and this one contains emotions
+enum class Emotions {
+    Angry,
+    Happy,
+    Sad,
+    Scared,
+    Confused
+};
+// Structs are user-defined data types that group variables together and this one groups variables for a persons name, momey, and emotion
+struct Person {
+    std::string name;
+    int money;
+    Emotions emotion; // Uses the enum class as a property
+};
+int main() {
+    Person alice = {"Alice", 150, Emotions::Happy}; // creates a person named alice
+}
+```
+* Next time I will continue learning more basic code that programmers use
 
 <!-- 
 * Links you used today (websites, videos, etc)
